@@ -2,3 +2,6 @@ select, input {
     display: block;
     margin-bottom: 10px; /* Optional: adds spacing between stacked elements */
 }
+body {
+    font-family: "Arial";
+}
